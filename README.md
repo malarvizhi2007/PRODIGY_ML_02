@@ -14,6 +14,12 @@
   <img src="https://img.shields.io/badge/Google%20Colab-Executed-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
 </p>
 
+<p align="center">
+  <a href="https://colab.research.google.com/drive/1qKbq1FGx9TtqsQsmFCMKrpwPeS5mHoHB?usp=sharing">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Google Colab"/>
+  </a>
+</p>
+
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
